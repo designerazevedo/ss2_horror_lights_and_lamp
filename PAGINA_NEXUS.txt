@@ -1,0 +1,150 @@
+NOME / NAME: SS2 Horror Lights & Shadows
+RESUMO / SUMMARY (max 350):
+Flickering, dying and swinging lamps, red alarm lights and power surges, real-time shadows from 8 lights, darkness away from the lamps, and a head lamp that casts shadows. Everything adjustable in game with the mouse (L).
+
+==================== DESCRICAO / DESCRIPTION (BBCode) ====================
+
+[size=5][b]SS2 Horror Lights & Shadows[/b][/size]
+[i]System Shock 2: 25th Anniversary Remaster[/i]
+
+[b]English[/b] | [b]Português abaixo[/b]
+
+The Von Braun was never this dark. Lamps fail, shadows move, and the only light you can trust is the one on your head.
+
+[size=4][b]Features[/b][/size]
+[list]
+[*][b]Faulty lamps[/b]: about a third of the lamps flicker, stutter and go out for a few seconds. Some are nearly dead and only give short bursts of light.
+[*][b]Swinging lamps[/b]: hanging lamps sway like a pendulum, and the shadows sway with them.
+[*][b]Red alarms[/b]: while an alarm is on, the lights near you pulse red.
+[*][b]Power surges[/b]: every few minutes the faulty lamps near you fail together.
+[*][b]Real-time shadows[/b]: monsters, people and objects (crates, machines, weapons on the floor) cast shadows from the [b]8 strongest lights[/b] near you.
+[*][b]Darkness[/b]: away from the lamps the station goes dark. Screens, signs and lamps stay lit.
+[*][b]Head lamp (T)[/b]: a forward-only beam from just above your eyes. It casts shadows and sometimes falters, like a weak battery.
+[*][b]Settings window (L)[/b]: adjust everything with the mouse while you play. Changes show at once.
+[/list]
+Lights that the map itself controls (alarms, switches, story events) are left alone.
+
+[size=4][b]Even better with SS2 Player Body[/b][/size]
+[b]SS2 Player Body[/b] gives you a full body in first person. With both mods, your own body's shadow moves with the lamps and the head lamp.
+
+[size=4][b]Install[/b][/size]
+[list=1]
+[*]Close the game.
+[*]Extract the zip anywhere.
+[*]Double-click [b]INSTALL.bat[/b] and accept the administrator prompt. It finds the game on Steam, GOG or Epic, or asks for the folder.
+[*]Start a [b]new game[/b]. A save only runs the mods it was started with.
+[/list]
+The installer switches the game to Direct3D 11 and binds the head lamp to T, or the first free key of H, Y, N, G, J. If another mod already has a d3d11.dll there (e.g. ReShade), the installer keeps it as d3d11.dll.bak. To remove the mod, double-click [b]UNINSTALL.bat[/b].
+
+[size=4][b]Keys[/b][/size]
+[list]
+[*][b]T[/b]: head lamp on/off. Change it in user.bnd: [i]bind t "set dummy_cmd headlamp"[/i].
+[*][b]L[/b]: settings window. While it is open, the mouse moves only inside it and the camera stays still. Ctrl+L and Alt+L still quick-load. Message history, which used L, needs another key. Change the window key with [i]PanelKey[/i] in SS2Shadows.ini.
+[/list]
+
+[size=4][b]Settings window (L)[/b][/size]
+[list]
+[*]The whole effect on/off.
+[*]Shadow lights, from 1 to 8.
+[*]Shadow range, strength, edge softness and length.
+[*]Whether objects cast shadows.
+[*]How dark the station gets, light around lamps, and glow that stays lit.
+[*]Head lamp shadow and cone.
+[*]Shadow resolution (takes effect on the next start).
+[*]"Defaults" and "Close and save" buttons.
+[/list]
+
+[size=4][b]Performance and requirements (8 shadow lights)[/b][/size]
+[list]
+[*][b]Minimum[/b]: GTX 1660 Super, RTX 2060 or RX 5600 XT, 4 GB video memory, for 1080p at 60 fps.
+[*][b]Recommended[/b]: RTX 3060, RX 6600 XT or better, 6 GB, for 1440p at 60 fps.
+[*][b]Weaker cards[/b] (GTX 1060, GTX 1650, RX 580): set "Shadow lights" to 4 in the window (L). If that is still slow, set "Shadow resolution" to 512.
+[/list]
+[b]How this was measured[/b]: on an RTX 4070 Ti at 1440p with its clock locked to 1500 MHz, in a room with 8 lights and about 55 characters and objects.
+[list]
+[*]Game alone: 3.1 ms per frame.
+[*]4 lights: 7.6 ms per frame.
+[*]8 lights: 9.3 ms per frame.
+[/list]
+The other cards were estimated from this measurement, with a margin for crowded rooms. They were not tested.
+
+[size=4][b]Compatibility[/b][/size]
+[list]
+[*]System Shock 2: 25th Anniversary Remaster (Nightdive). It does [b]not[/b] work on the original 1999 game.
+[*]Direct3D 11 only. The installer sets it.
+[*]Other mods that replace d3d11.dll (e.g. ReShade) or dxgi.dll (e.g. SS2GraphicsHook) may conflict.
+[/list]
+
+System Shock 2 (c) Nightdive Studios.
+
+[line]
+
+[size=4][b]Portugues[/b][/size]
+
+A Von Braun nunca foi tão escura. As lâmpadas falham, as sombras se mexem, e a única luz em que dá para confiar é a da sua cabeça.
+
+[b]Recursos[/b]
+[list]
+[*][b]Lâmpadas com defeito[/b]: cerca de um terço das lâmpadas pisca, gagueja e apaga por alguns segundos. Algumas estão quase mortas e só dão rajadas curtas de luz.
+[*][b]Lâmpadas balançando[/b]: as lâmpadas penduradas balançam como um pêndulo, e as sombras balançam junto.
+[*][b]Alarmes vermelhos[/b]: durante um alarme, as luzes perto de você pulsam em vermelho.
+[*][b]Quedas de energia[/b]: de tempos em tempos as lâmpadas defeituosas perto de você falham juntas.
+[*][b]Sombras em tempo real[/b]: monstros, pessoas e objetos (caixas, máquinas, armas no chão) projetam sombras das [b]8 luzes mais fortes[/b] perto de você.
+[*][b]Escuridão[/b]: longe das lâmpadas a estação fica escura. Telas, letreiros e lâmpadas continuam acesos.
+[*][b]Lanterna de cabeça (T)[/b]: um feixe só para a frente, saindo de cima dos olhos. Ela projeta sombras e falha de vez em quando, como uma bateria fraca.
+[*][b]Janela de ajustes (L)[/b]: ajuste tudo com o mouse enquanto joga. As mudanças aparecem na hora.
+[/list]
+As luzes que o próprio mapa controla (alarmes, interruptores, eventos da história) não são tocadas.
+
+[b]Fica ainda melhor com o SS2 Player Body[/b]
+O [b]SS2 Player Body[/b] dá a você um corpo inteiro em primeira pessoa. Com os dois mods, a sombra do seu próprio corpo se move com as lâmpadas e com a lanterna.
+
+[b]Instalar[/b]
+[list=1]
+[*]Feche o jogo.
+[*]Extraia o zip em qualquer pasta.
+[*]Dê dois cliques em [b]INSTALL.bat[/b] e aceite o pedido de administrador. Ele acha o jogo na Steam, GOG ou Epic, ou pergunta a pasta.
+[*]Comece um [b]jogo novo[/b]. Um save só roda os mods com que ele foi iniciado.
+[/list]
+O instalador põe o jogo em Direct3D 11 e liga a lanterna na tecla T, ou na primeira livre entre H, Y, N, G e J. Se outro mod já tiver um d3d11.dll ali (ex.: ReShade), ele guarda esse arquivo como d3d11.dll.bak. Para remover o mod, dê dois cliques em [b]UNINSTALL.bat[/b].
+
+[b]Teclas[/b]
+[list]
+[*][b]T[/b]: liga e desliga a lanterna. Para trocar, edite no user.bnd: [i]bind t "set dummy_cmd headlamp"[/i].
+[*][b]L[/b]: janela de ajustes. Enquanto ela está aberta, o mouse só mexe nela e a câmera fica parada. Ctrl+L e Alt+L continuam carregando o jogo. O histórico de mensagens, que usava o L, precisa de outra tecla. Para trocar a tecla da janela, use [i]PanelKey[/i] no SS2Shadows.ini.
+[/list]
+
+[b]Janela de ajustes (L), em inglês[/b]
+[list]
+[*][i]Shadows and darkness[/i]: liga e desliga o efeito todo.
+[*][i]Shadow lights[/i]: luzes com sombra, de 1 a 8.
+[*][i]Light range, Shadow strength, Edge softness, Shadow length[/i]: alcance, força, maciez da borda e comprimento da sombra.
+[*][i]Objects cast shadows[/i]: se os objetos fazem sombra.
+[*][i]Darkness away from lamps, Light around lamps, Lamp reach, Glow kept lit[/i]: o quanto a estação escurece e a luz das lâmpadas.
+[*][i]Head lamp shadow, Head lamp cone[/i]: sombra e cone da lanterna.
+[*][i]Shadow resolution[/i]: resolução das sombras (vale ao reiniciar o jogo).
+[*]Botões "Defaults" (valores padrão) e "Close and save" (fechar e salvar).
+[/list]
+
+[b]Desempenho e requisitos (8 luzes com sombra)[/b]
+[list]
+[*][b]Mínimo[/b]: GTX 1660 Super, RTX 2060 ou RX 5600 XT, com 4 GB de vídeo, para 1080p a 60 FPS.
+[*][b]Recomendado[/b]: RTX 3060, RX 6600 XT ou melhor, com 6 GB, para 1440p a 60 FPS.
+[*][b]Placas mais fracas[/b] (GTX 1060, GTX 1650, RX 580): na janela (L), baixe "Shadow lights" para 4. Se ainda pesar, ponha "Shadow resolution" em 512.
+[/list]
+[b]Como medi[/b]: numa RTX 4070 Ti em 1440p, com o clock fixo em 1500 MHz, numa sala com 8 luzes e uns 55 personagens e objetos.
+[list]
+[*]Só o jogo: 3,1 ms por quadro.
+[*]4 luzes: 7,6 ms por quadro.
+[*]8 luzes: 9,3 ms por quadro.
+[/list]
+As outras placas foram estimadas a partir dessa medição, com folga para salas cheias. Não foram testadas.
+
+[b]Compatibilidade[/b]
+[list]
+[*]System Shock 2: 25th Anniversary Remaster (Nightdive). [b]Não[/b] funciona no jogo original de 1999.
+[*]Só Direct3D 11. O instalador já ajusta.
+[*]Outros mods que trocam o d3d11.dll (ex.: ReShade) ou o dxgi.dll (ex.: SS2GraphicsHook) podem conflitar.
+[/list]
+
+System Shock 2 (c) Nightdive Studios.
